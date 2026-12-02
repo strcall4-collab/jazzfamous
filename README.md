@@ -1,1 +1,7 @@
-# jazzfamous
+{
+  "tokens": [
+    "9139309331:AAGRVI4-eJrxK0yzQNuKe1hRyPMNNlWt2Cs",
+    "8574314800:AAGCWSbA17wSQpb-gj_38eT-9N7da1r-xvk",
+    "8369859973:AAHqpGHSKXTir8xUELUwaPNI2GVn0gmbStY"
+  ]
+}
